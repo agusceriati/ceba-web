@@ -1,0 +1,16 @@
+/*
+ * Paleta CEBÁ — variables globales (canales RGB para usar opacidad desde Tailwind).
+ * Inspirada en la identidad original: terracota del mate, crema y tinta cálida,
+ * más un verde yerba para los productos propios.
+ */
+:root {
+  --c-ink: 22 19 15; /* Tinta cálida       #16130F */
+  --c-paper: 246 240 231; /* Crema            #F6F0E7 */
+  --c-sand: 236 226 212; /* Arena             #ECE2D4 */
+  --c-card: 252 249 244; /* Tarjeta           #FCF9F4 */
+  --c-clay: 194 66 31; /* Terracota           #C2421F (texto y botones, AA sobre crema) */
+  --c-ember: 232 107 69; /* Brasa (acento sobre fondos oscuros) #E86B45 */
+  --c-sage: 63 107 58; /* Verde yerba         #3F6B3A */
+  --c-line: 222 211 196; /* Líneas            #DED3C4 */
+  --c-muted: 92 84 74; /* Texto secundario    #5C544A */
+}
